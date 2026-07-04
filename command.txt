@@ -1,0 +1,28 @@
+DevOps Project
+Task 2: Jenkins Remoting Project
+
+=========================================
+1. Download Jenkins Agent
+=========================================
+
+curl.exe -sO http://localhost:8080/jnlpJars/agent.jar
+
+=========================================
+2. Connect Windows Agent
+=========================================
+
+java -jar agent.jar -url http://localhost:8080/ -secret *************** -webSocket -workDir "C:\Jenkins-Agent"
+
+=========================================
+3. Build Commands
+=========================================
+
+echo Hello from Jenkins Agent!
+
+hostname
+
+java -version
+
+echo Task 2 - Jenkins Remoting Project executed successfully > result.txt
+
+dir
